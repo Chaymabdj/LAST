@@ -8,10 +8,12 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Lock, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
+import { useTheme } from "@/components/ThemeProvider";
 
 export default function ResetPassword() {
   const navigate = useNavigate();
   const { toast } = useToast();
+  const { theme } = useTheme();
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [ready, setReady] = useState(false);
@@ -47,6 +49,7 @@ export default function ResetPassword() {
     <div className="min-h-[80vh] flex items-center justify-center py-16 px-4">
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-md">
         <div className="text-center mb-8">
+          <img src={theme === "dark" ? "/logo-dark.png" : "/logo.png"} alt="GreenWheels" className="h-16 w-auto mx-auto mb-4 object-contain" />
           <h1 className="font-display text-3xl font-bold">Nouveau mot de passe</h1>
         </div>
         <Card>

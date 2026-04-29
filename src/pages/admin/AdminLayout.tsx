@@ -45,7 +45,7 @@ export default function AdminLayout() {
         <img
           src={theme === "dark" ? "/logo-dark.png" : "/logo.png"}
           alt="GreenWheels"
-          className={`${theme === "dark" ? "h-10 w-auto" : "h-8 w-8"} object-contain`}
+          className="h-10 w-auto object-contain"
         />
         {!collapsed && <span className="font-display font-bold text-gradient">Admin</span>}
       </div>

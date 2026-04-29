@@ -42,7 +42,7 @@ export default function Header() {
           <img
             src={theme === "dark" ? "/logo-dark.png" : "/logo.png"}
             alt="GreenWheels"
-            className={cn("object-contain", theme === "dark" ? "h-12 w-auto" : "h-10 w-10")}
+            className="h-12 w-auto object-contain"
           />
         </Link>
 
